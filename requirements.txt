@@ -1,0 +1,11 @@
+pip install tensorflow opencv-python keras numpy matplotlib seaborn scikit-learn
+
+python 3.13.*
+
+pip install tensorflow
+
+Price: 10k
+
+student: 600-800
+
+
